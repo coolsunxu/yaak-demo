@@ -2,7 +2,7 @@ type: http_request
 model: http_request
 id: rq_n7H8DcBybF
 createdAt: 2025-11-30T05:17:09.493479100
-updatedAt: 2025-11-30T05:18:05.287192
+updatedAt: 2025-11-30T08:48:04.389162500
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
@@ -10,11 +10,15 @@ authenticationType: null
 body:
   text: |-
     {
-      "eid": "{{eid}}",
+      "eid": "os::BC071D-22524W5000263",
       "time_out": 10,
       "request": {
-        "max_depth": 1,
-        "param_paths": [
+        "first_level_only": false,
+        "return_commands": true,
+        "return_events": true,
+        "return_params": true,
+        "return_unique_key_sets": true,
+        "obj_paths": [
           "Device."
         ]
       }
@@ -29,5 +33,5 @@ headers:
 method: POST
 name: getSupportDM
 sortPriority: -1762675278086.997
-url: http://localhost:8080/api/ws/sendGet
+url: http://localhost:8080/api/ws/sendGetSupportDM
 urlParameters: []

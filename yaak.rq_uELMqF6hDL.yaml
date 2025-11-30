@@ -2,23 +2,13 @@ type: http_request
 model: http_request
 id: rq_uELMqF6hDL
 createdAt: 2025-11-30T05:17:07.894595800
-updatedAt: 2025-11-30T05:17:44.238669300
+updatedAt: 2025-11-30T08:57:02.796848400
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
 authenticationType: null
 body:
-  text: |-
-    {
-      "eid": "{{eid}}",
-      "time_out": 10,
-      "request": {
-        "max_depth": 1,
-        "param_paths": [
-          "Device."
-        ]
-      }
-    }
+  text: "{\n  \"eid\": \"os::BC071D-22524W5000263\",\n  \"time_out\": 10,\n  \"request\": {\n    \"command\": \"Device.LocalAgent.Controller.[Alias=='TAUC'].SendOnBoardRequest()\",\n    \"command_key\": \"${[ uuid.v4() ]}\",\n    \"send_resp\": true,\n    \"input_args\": {\n      \n    }\n  }\n}"
 bodyType: application/json
 description: ''
 headers:
@@ -29,5 +19,5 @@ headers:
 method: POST
 name: operate
 sortPriority: -1762675278086.997
-url: http://localhost:8080/api/ws/sendGet
+url: http://localhost:8080/api/ws/sendOperate
 urlParameters: []
