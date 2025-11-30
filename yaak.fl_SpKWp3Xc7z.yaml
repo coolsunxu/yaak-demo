@@ -1,0 +1,13 @@
+type: folder
+model: folder
+id: fl_SpKWp3Xc7z
+createdAt: 2025-11-16T13:00:13.041724400
+updatedAt: 2025-11-16T13:00:13.041725
+workspaceId: wk_UdqzckoTmM
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: netty-client-simulator
+sortPriority: -1763298013029.0

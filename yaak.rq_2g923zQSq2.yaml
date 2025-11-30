@@ -1,0 +1,33 @@
+type: http_request
+model: http_request
+id: rq_2g923zQSq2
+createdAt: 2025-11-30T05:17:01.566495600
+updatedAt: 2025-11-30T05:17:22.126821
+workspaceId: wk_UdqzckoTmM
+folderId: fl_99wtsHKGzs
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "eid": "{{eid}}",
+      "time_out": 10,
+      "request": {
+        "max_depth": 1,
+        "param_paths": [
+          "Device."
+        ]
+      }
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: H8KMbag5xp
+method: POST
+name: set
+sortPriority: -1762675278086.997
+url: http://localhost:8080/api/ws/sendGet
+urlParameters: []

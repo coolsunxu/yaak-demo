@@ -1,0 +1,14 @@
+type: workspace
+model: workspace
+id: wk_UdqzckoTmM
+createdAt: 2025-11-08T03:16:18.412588200
+updatedAt: 2025-11-08T03:16:18.412588500
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: Yaak
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0

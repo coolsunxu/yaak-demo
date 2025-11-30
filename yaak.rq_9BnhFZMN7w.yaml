@@ -1,0 +1,26 @@
+type: http_request
+model: http_request
+id: rq_9BnhFZMN7w
+createdAt: 2025-11-16T13:00:17.902514200
+updatedAt: 2025-11-30T05:16:02.949927500
+workspaceId: wk_UdqzckoTmM
+folderId: fl_SpKWp3Xc7z
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+        "batch":50000
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: 9hfD3rEANm
+method: POST
+name: AddClient
+sortPriority: -1762675278086.998
+url: http://localhost:8080/client/add
+urlParameters: []
