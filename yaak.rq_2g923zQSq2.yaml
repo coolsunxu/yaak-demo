@@ -2,13 +2,13 @@ type: http_request
 model: http_request
 id: rq_2g923zQSq2
 createdAt: 2025-11-30T05:17:01.566495600
-updatedAt: 2025-11-30T08:39:23.852331500
+updatedAt: 2025-12-07T12:55:34.156072
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
 authenticationType: null
 body:
-  text: "{\n  \"eid\": \"os::BC071D-22524W5000263\",\n  \"time_out\": 10,\n  \"request\": {\n    \"allow_partial\": true,\n    \"update_objs\": [\n      {\n        \"obj_path\": \"Device.X_PRPL-COM_WANManager.WAN.4.\",\n        \"param_settings\": [\n          {\n            \"param\": \"EnableSensing\",\n            \"value\": \"false\",\n            \"required\": true\n          } \n        ]\n      }\n    ]\n  }\n}"
+  text: "{\n  \"eid\": ${[ eid ]},\n  \"time_out\": 10,\n  \"request\": {\n    \"allow_partial\": true,\n    \"update_objs\": [\n      {\n        \"obj_path\": \"Device.X_PRPL-COM_WANManager.WAN.4.\",\n        \"param_settings\": [\n          {\n            \"param\": \"EnableSensing\",\n            \"value\": \"true\",\n            \"required\": true\n          } \n        ]\n      }\n    ]\n  }\n}"
 bodyType: application/json
 description: ''
 headers:
@@ -19,5 +19,5 @@ headers:
 method: POST
 name: set
 sortPriority: -1762675278086.997
-url: http://localhost:8080/api/ws/sendSet
+url: http://127.0.0.1:8080/api/ws/sendSet
 urlParameters: []

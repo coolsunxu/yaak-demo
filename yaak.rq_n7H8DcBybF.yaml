@@ -2,7 +2,7 @@ type: http_request
 model: http_request
 id: rq_n7H8DcBybF
 createdAt: 2025-11-30T05:17:09.493479100
-updatedAt: 2025-11-30T08:48:04.389162500
+updatedAt: 2025-12-07T12:55:19.842302500
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
@@ -10,7 +10,7 @@ authenticationType: null
 body:
   text: |-
     {
-      "eid": "os::BC071D-22524W5000263",
+      "eid": ${[ eid ]},
       "time_out": 10,
       "request": {
         "first_level_only": false,

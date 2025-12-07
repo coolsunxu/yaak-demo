@@ -2,13 +2,13 @@ type: http_request
 model: http_request
 id: rq_uELMqF6hDL
 createdAt: 2025-11-30T05:17:07.894595800
-updatedAt: 2025-11-30T08:57:02.796848400
+updatedAt: 2025-12-07T12:55:25.160798300
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
 authenticationType: null
 body:
-  text: "{\n  \"eid\": \"os::BC071D-22524W5000263\",\n  \"time_out\": 10,\n  \"request\": {\n    \"command\": \"Device.LocalAgent.Controller.[Alias=='TAUC'].SendOnBoardRequest()\",\n    \"command_key\": \"${[ uuid.v4() ]}\",\n    \"send_resp\": true,\n    \"input_args\": {\n      \n    }\n  }\n}"
+  text: "{\n  \"eid\": ${[ eid ]},\n  \"time_out\": 10,\n  \"request\": {\n    \"command\": \"Device.LocalAgent.Controller.[Alias=='TAUC'].SendOnBoardRequest()\",\n    \"command_key\": \"${[ uuid.v4() ]}\",\n    \"send_resp\": true,\n    \"input_args\": {\n      \n    }\n  }\n}"
 bodyType: application/json
 description: ''
 headers:

@@ -2,7 +2,7 @@ type: http_request
 model: http_request
 id: rq_xZHo7VZ5UB
 createdAt: 2025-11-30T05:17:06.022962800
-updatedAt: 2025-11-30T08:33:46.889976400
+updatedAt: 2025-12-07T12:58:50.569701200
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
@@ -10,12 +10,12 @@ authenticationType: null
 body:
   text: |-
     {
-      "eid": "os::BC071D-22524W5000263",
+      "eid": ${[ eid ]},
       "time_out": 10,
       "request": {
         "allow_partial": true,
         "obj_paths": [
-          "Device.X_PRPL-COM_WANManager.WAN.4."
+          "Device.X_PRPL-COM_WANManager.WAN.5."
         ]
       }
     }
@@ -29,5 +29,5 @@ headers:
 method: POST
 name: delete
 sortPriority: -1762675278086.997
-url: http://localhost:8080/api/ws/sendDelete
+url: http://127.0.0.1:8080/api/ws/sendDelete
 urlParameters: []
