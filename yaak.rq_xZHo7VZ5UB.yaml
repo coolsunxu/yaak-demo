@@ -2,7 +2,7 @@ type: http_request
 model: http_request
 id: rq_xZHo7VZ5UB
 createdAt: 2025-11-30T05:17:06.022962800
-updatedAt: 2025-12-07T12:58:50.569701200
+updatedAt: 2025-12-07T13:04:02.986834200
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
@@ -29,5 +29,5 @@ headers:
 method: POST
 name: delete
 sortPriority: -1762675278086.997
-url: http://127.0.0.1:8080/api/ws/sendDelete
+url: http://${[ HOST ]}:8080/api/ws/sendDelete
 urlParameters: []

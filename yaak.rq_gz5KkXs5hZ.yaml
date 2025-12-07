@@ -2,7 +2,7 @@ type: http_request
 model: http_request
 id: rq_gz5KkXs5hZ
 createdAt: 2025-11-22T12:22:48.798354700
-updatedAt: 2025-12-07T12:55:16.679072100
+updatedAt: 2025-12-07T13:03:44.748335100
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
@@ -29,5 +29,5 @@ headers:
 method: POST
 name: get
 sortPriority: -1762675278086.998
-url: http://127.0.0.1:8080/api/ws/sendGet
+url: http://${[ HOST ]}:8080/api/ws/sendGet
 urlParameters: []

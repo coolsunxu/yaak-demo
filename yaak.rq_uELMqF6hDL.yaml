@@ -2,7 +2,7 @@ type: http_request
 model: http_request
 id: rq_uELMqF6hDL
 createdAt: 2025-11-30T05:17:07.894595800
-updatedAt: 2025-12-07T12:55:25.160798300
+updatedAt: 2025-12-07T13:03:49.421960900
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
@@ -19,5 +19,5 @@ headers:
 method: POST
 name: operate
 sortPriority: -1762675278086.997
-url: http://localhost:8080/api/ws/sendOperate
+url: http://${[ HOST ]}:8080/api/ws/sendOperate
 urlParameters: []
