@@ -1,0 +1,33 @@
+type: http_request
+model: http_request
+id: rq_y2j6xHjFwP
+createdAt: 2025-12-15T11:05:05.863802200
+updatedAt: 2025-12-15T11:07:48.192316900
+workspaceId: wk_UdqzckoTmM
+folderId: fl_99wtsHKGzs
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "eid": ${[ eid ]},
+      "time_out": 10,
+      "request": {
+        "allow_partial": true,
+        "obj_paths": [
+          "Device.LocalAgent.Subscription.28."
+        ]
+      }
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: H8KMbag5xp
+method: POST
+name: deleteSubscription
+sortPriority: -1762675278086.996
+url: http://${[ HOST ]}:8080/api/ws/sendDelete
+urlParameters: []

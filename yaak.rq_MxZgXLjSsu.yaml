@@ -1,0 +1,52 @@
+type: http_request
+model: http_request
+id: rq_MxZgXLjSsu
+createdAt: 2025-12-18T14:10:42.261620700
+updatedAt: 2025-12-18T14:12:02.250787
+workspaceId: wk_UdqzckoTmM
+folderId: fl_99wtsHKGzs
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "eid": ${[ eid ]},
+      "time_out": 10,
+      "request": {
+        "allow_partial": true,
+        "create_objs": [
+          {
+            "obj_path": "Device.LocalAgent.Subscription.",
+            "param_settings": [
+              {
+                "param": "ID",
+                "value": "WAN_SUB_ValueChange",
+                "required": true
+              },
+              {
+                "param": "ReferenceList",
+                "value": "Device.X_PRPL-COM_WANManager.WAN.4.EnableSensing",
+                "required": true
+              },
+              {
+                "param": "NotifType",
+                "value": "ValueChange",
+                "required": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: H8KMbag5xp
+method: POST
+name: addValueChange
+sortPriority: -1762675278086.995
+url: http://${[ HOST ]}:8080/api/ws/sendAdd
+urlParameters: []

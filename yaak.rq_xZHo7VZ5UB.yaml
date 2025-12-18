@@ -2,7 +2,7 @@ type: http_request
 model: http_request
 id: rq_xZHo7VZ5UB
 createdAt: 2025-11-30T05:17:06.022962800
-updatedAt: 2025-12-07T13:04:02.986834200
+updatedAt: 2025-12-15T13:33:05.831571600
 workspaceId: wk_UdqzckoTmM
 folderId: fl_99wtsHKGzs
 authentication: {}
@@ -15,7 +15,7 @@ body:
       "request": {
         "allow_partial": true,
         "obj_paths": [
-          "Device.X_PRPL-COM_WANManager.WAN.5."
+          "Device.X_PRPL-COM_WANManager.WAN.9."
         ]
       }
     }
